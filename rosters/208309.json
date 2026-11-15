@@ -4,7 +4,7 @@
 "days": [
 {
 "date": "08-01",
-"day": "Tues",
+"day": "Tue",
 "title": "",
 "ward": "Deepmala",
 "nicu": "Kshitiz",
@@ -88,7 +88,7 @@
 },
 {
 "date": "08-08",
-"day": "Tues",
+"day": "Tue",
 "title": "",
 "ward": "Pritha",
 "nicu": "Madan",
@@ -172,7 +172,7 @@
 },
 {
 "date": "08-15",
-"day": "Tues",
+"day": "Tue",
 "title": "",
 "ward": "Samichhya",
 "nicu": "Kshitiz",
@@ -191,7 +191,7 @@
 "picu": "Srijana",
 "er": "Devaki",
 "second": "Dilip",
-"opd": "Saurav Singh, Shikha, Sinda, Pritha, Salina, Mrinal",
+"opd": "Saurav Singh, Shikha, Sinda, Pritha, Salina",
 "nagarHospital": "Nischal"
 },
 {
@@ -256,7 +256,7 @@
 },
 {
 "date": "08-22",
-"day": "Tues",
+"day": "Tue",
 "title": "",
 "ward": "Pritha",
 "nicu": "Shikha",
@@ -340,7 +340,7 @@
 },
 {
 "date": "08-29",
-"day": "Tues",
+"day": "Tue",
 "title": "",
 "ward": "Pritha",
 "nicu": "Sinda",
