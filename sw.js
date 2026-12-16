@@ -1,6 +1,6 @@
 /* Bump this on every deploy so installed clients re-run install() and
    drop the stale cached app JS (Cache-First SW never revalidates assets). */
-const CACHE_NAME = 'duty-app-v35';
+const CACHE_NAME = 'duty-app-v36';
 const ASSETS = [
   './',
   './index.html',
@@ -15,6 +15,7 @@ const ASSETS = [
   './modules/rendering.js',
   './modules/modals.js',
   './modules/print.js',
+  './modules/analysis.js',
   './modules/roster-data.js',
   './manifest.webmanifest',
   './icons/apple-touch-icon.png',
