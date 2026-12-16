@@ -14,8 +14,6 @@ import {
 import { renderSwapModal, clearSwaps, swapCount, getSwaps, setSwaps, applySwapsToDays } from './swaps.js';
 import { openAlertModal, saveAlertSettings, sendTestNotification, scheduleDutyAlerts } from './alerts.js';
 import { printRoster, PRINT_STYLES } from './print.js';
-import { openAnalysisModal, closeAnalysisModal } from './analysis.js';
-export { openAnalysisModal, closeAnalysisModal };
 import { renderScrollView, renderMonthView, setRealTodayIndex, setCurrentIndex, getRealTodayIndex, notesDB, closeNoteModal as closeNoteModalFromRendering, mrinalDutyAt, replaceNotes } from './rendering.js';
 
 export function openSettingsModal() {
@@ -103,13 +101,6 @@ function buildSettingsContent() {
         </div>
         <span style="color:var(--text-muted);">›</span>
       </div>
-      <div class="settings-item" data-action="analysis">
-        <div class="settings-item-icon">📊</div>
-        <div style="flex:1;">
-          <div class="settings-item-label">Roster Analysis</div>
-        </div>
-        <span style="color:var(--text-muted);">›</span>
-      </div>
       <div class="settings-item" data-action="print">
         <div class="settings-item-icon">🖨️</div>
         <div style="flex:1;">
@@ -158,7 +149,6 @@ function buildSettingsContent() {
       if (action === 'theme') return; // handled by switch
       closeSettingsModal();
       if (action === 'generate') openRosterModal();
-      else if (action === 'analysis') openAnalysisModal();
       else if (action === 'print') { openPrintModal(); }
       else if (action === 'swap') { openSwapModal(); }
       else if (action === 'swap-clear') { clearSwaps(); showToast('All swaps reverted'); dispatchEvent(new CustomEvent('roster-changed')); }
@@ -800,7 +790,7 @@ export function closeAllModals() {
   closeNoteModalFromRendering?.();
   const im = document.getElementById('install-modal');
   if (im && im.classList.contains('show')) im.classList.remove('show');
-  ['note-modal', 'alert-modal', 'roster-modal', 'settings-modal', 'swap-modal', 'cloud-modal', 'roster-sync-modal', 'backup-modal', 'search-modal', 'print-modal', 'analysis-modal'].forEach(id => {
+  ['note-modal', 'alert-modal', 'roster-modal', 'settings-modal', 'swap-modal', 'cloud-modal', 'roster-sync-modal', 'backup-modal', 'search-modal', 'print-modal'].forEach(id => {
     const m = document.getElementById(id);
     if (m) m.classList.remove('show');
   });
